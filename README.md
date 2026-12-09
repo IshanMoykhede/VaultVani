@@ -401,28 +401,25 @@ Open the local URL displayed by Vite in your browser.
 
 ---
 
-## 📸 Application Screenshots
+## 📸 Screenshots
 
-<!-- Add your actual application screenshots here -->
+### Landing Page
+![Landing Page](docs/image/landingPage.png)
 
 ### Dashboard
+![Dashboard](docs/image/Dashboard.png)
 
-![VaultVani Dashboard](docs/images/dashboard.png)
+### Login
+![Login](docs/image/Login.png)
 
-### Secure Document Management
+### Document Vault
+![Vault](docs/image/Vault.png)
 
-![Document Management](docs/images/document-management.png)
+### File Upload
+![File Upload](docs/image/fileUpload.png)
 
-### AI-Powered Document Chat
-
-![RAG Chat](docs/images/rag-chat.png)
-
-### Vault Security
-
-![Vault Security](docs/images/vault-security.png)
-
----
-
+### AI Chat
+![AI Chat](docs/image/chat.png)
 ## 🎯 Project Highlights
 
 VaultVani demonstrates the integration of:
